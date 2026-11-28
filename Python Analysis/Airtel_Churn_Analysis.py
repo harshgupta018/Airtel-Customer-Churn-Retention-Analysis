@@ -1,7 +1,3 @@
-
-# AIRTEL-INSPIRED CUSTOMER CHURN ANALYSIS
-# Libraries: NumPy, Pandas, Matplotlib ONLY
-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
